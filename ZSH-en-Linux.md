@@ -56,3 +56,7 @@ Ahora para establecer ZSH como la shell por defecto vamos a ejecutar el siguient
 `sudo usermod -s /usr/bin/zsh $(whoami)`
 
 ![](https://github.com/Mow3d/imageassets/blob/main/zsh_10.png)
+
+Ahora vamos a reiniciar nuestro computador. Puedes hacerlo desde el boton de Restart o Reiniciar en el menu o ejecutar el siguiente comando en consola.
+
+`sudo reboot`
