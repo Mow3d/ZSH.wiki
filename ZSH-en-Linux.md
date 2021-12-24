@@ -1,7 +1,7 @@
 # Instalando y configurando ZSH y OH-MY-ZSH en Linux.
 
 
-ZSH es otra shell como Bash pero tiene funciones de usabilidad avanzadas que Bash y algunos otros shells no tienen. 
+ZSH es otra shell como Bash pero tiene funciones de usabilidad mas avanzadas que Bash y algunos otros shells no tienen. 
 
 Podemos hacer una integracion con sistema de control de versiones de Git usando complementos, lo cual es una excelente y potente herramienta para los desarrolladores de software.
 
