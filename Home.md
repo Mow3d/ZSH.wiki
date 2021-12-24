@@ -9,6 +9,10 @@ ZSH es mucho más personalizable que Bash y tiene una gran compatibilidad con te
 
 ## Instalando ZSH Shell.
 
+ZSH está disponible en los repositorios de paquetes de Linux. Debemos primero actualizar el repositorio del sistema operativo con el siguiente comando:
 
 
 `sudo apt-get update`
+
+
+![Update os](https://github.com/Mow3d/imageassets/blob/main/zsh_1.png)
